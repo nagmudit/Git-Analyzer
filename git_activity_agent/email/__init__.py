@@ -1,0 +1,1 @@
+"""Email generation sub-package."""

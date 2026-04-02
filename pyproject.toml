@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "git-activity-agent"
+version = "1.0.0"
+description = "Context-Aware Git Activity Agent with Persistent Memory"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27.0",
+    "openai>=1.30.0",
+    "pydantic>=2.5.0",
+    "python-dotenv>=1.0.0",
+    "tenacity>=8.2.0",
+]
+
+[project.scripts]
+git-activity-agent = "git_activity_agent.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["git_activity_agent*"]
