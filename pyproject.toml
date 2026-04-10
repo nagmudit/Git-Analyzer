@@ -17,6 +17,7 @@ dependencies = [
 
 [project.scripts]
 git-activity-agent = "git_activity_agent.__main__:main"
+git-activity-daywise = "git_activity_agent.daywise:main"
 
 [tool.setuptools.packages.find]
 include = ["git_activity_agent*"]

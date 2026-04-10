@@ -71,6 +71,15 @@ python -m git_activity_agent --hours 48
 # Specific date
 python -m git_activity_agent --date 2025-01-15
 
+# Day-wise analysis (interactive selection of repo + time window)
+python -m git_activity_agent.daywise
+
+# Day-wise analysis for selected repo and lookback window
+python -m git_activity_agent.daywise --hours 168 --repo Git-Analyzer
+
+# Day-wise analysis for explicit date range (inclusive)
+python -m git_activity_agent.daywise --start-date 2026-03-01 --end-date 2026-03-31 --repo nagmudit/Git-Analyzer
+
 # Plain text (no LLM polishing)
 python -m git_activity_agent --plain
 
@@ -79,6 +88,9 @@ python -m git_activity_agent --log-level DEBUG
 ```
 
 The email is printed to the console and saved to `output/<date>.txt`.
+
+The day-wise report is printed to the console and saved to
+`output/daywise_<from>_to_<to>.txt` by default.
 
 ## How It Works
 
